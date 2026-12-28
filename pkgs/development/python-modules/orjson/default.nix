@@ -43,6 +43,8 @@ buildPythonPackage (finalAttrs: {
 
   build-system = [ flit-core ];
 
+  pythonRelaxBuildSystem = [ "flit-core" ];
+
   dependencies = [ meteorjson ];
 
   nativeCheckInputs = [
